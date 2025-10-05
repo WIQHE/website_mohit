@@ -1,6 +1,5 @@
-# 🎵 Music Portfolio Website
+# 🎵 Anjali's Portfolio Website
 
-> A modern, professional platform to showcase teaching, performances, and enable seamless class registration with integrated payments.
 
 ---
 
